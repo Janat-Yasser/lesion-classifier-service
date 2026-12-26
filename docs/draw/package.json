@@ -1,0 +1,12 @@
+{
+  "name": "lesion-readme-pictures",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "draw": "node draw.mjs"
+  },
+  "dependencies": {
+    "@fontsource/gabarito": "6.0.0",
+    "fontkit": "3.1.1"
+  }
+}
